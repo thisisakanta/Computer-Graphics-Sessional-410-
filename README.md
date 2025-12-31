@@ -47,10 +47,3 @@ This repository contains two standalone C++ graphics assignments: a CPU ray trac
   ./rasterizer
   ```
 
-## Notes & Tips
-
-- Keep `scene.txt` and `config.txt` next to each executable, or adjust the paths in code before building.
-- For the ray tracer, ensure OpenGL/GLUT libraries are discoverable by your compiler/linker. On Windows, installing freeglut and adding its `include` and `lib` paths to your toolchain is typically required.
-- The ray tracer uses recursion for mirror reflection: `recursionLevel` controls max depth; higher values are slower but capture more bounces.
-- If the floor texture load fails, the checkerboard falls back to black/white; place a valid image and update the hard-coded path in `init()` to enable texturing.
-- Generated BMPs are uncompressed; consider converting them to PNG if you need smaller artifacts for sharing.
